@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ZeyroVex/NexStudio">GitHub</a> •
-  <a href="https://github.com/ZeyroVex/NexStudio/releases/latest">Download</a> •
+  <a href="https://github.com/NexStudioDev/NexStudio">GitHub</a> •
+  <a href="https://github.com/NexStudioDev/NexStudio/releases/latest">Download</a> •
   <a href="LICENSE">GPL-3.0</a>
 </p>
 
@@ -42,19 +42,23 @@ Our mission is to create a powerful, modern and accessible environment for devel
 
 ## Download
 
-[Download the latest version of NexStudio](https://github.com/ZeyroVex/NexStudio/releases/latest)
+[Download the latest version of NexStudio](https://github.com/NexStudioDev/NexStudio/releases/latest)
 
 ## Development
 
 NexStudio is currently under development.
 
+## Credits
+
+NexStudio is an independent project based on open-source software.
+
+Original copyright notices and required attributions are preserved.
+
 ## License
 
 GNU General Public License v3.0 (GPL-3.0).
 
-Required original copyright notices and attributions are preserved.
-
-All modifications must comply with GPL-3.0.
+All modifications and distributions must comply with GPL-3.0.
 
 ## Disclaimer
 
