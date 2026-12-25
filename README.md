@@ -9,13 +9,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ZeyroVex/NexStudio">GitHub</a>
+  <a href="https://github.com/ZeyroVex/NexStudio">GitHub</a> •
+  <a href="https://github.com/ZeyroVex/NexStudio/releases/latest">Download</a> •
   <a href="LICENSE">GPL-3.0</a>
 </p>
 
-**NexStudio** is an independent game development editor based on the open-source Rustudio project.
+**NexStudio** is an independent game development editor developed by ZeyroVex.
 
-Our mission is to create a powerful, modern and accessible environment for developing Roblox experiences.
+Our mission is to create a powerful, modern and accessible environment for developing games.
 
 ## Features
 
@@ -39,22 +40,20 @@ Our mission is to create a powerful, modern and accessible environment for devel
 - Web
 - iOS
 
+## Download
+
+[Download the latest version of NexStudio](https://github.com/ZeyroVex/NexStudio/releases/latest)
+
 ## Development
 
 NexStudio is currently under development.
-
-## Credits
-
-Based on the original open-source Rustudio project.
-
-Original project:
-https://github.com/rustudio-org/rustudio
 
 ## License
 
 GNU General Public License v3.0 (GPL-3.0).
 
-Original copyright notices and attribution are preserved.
+Required original copyright notices and attributions are preserved.
+
 All modifications must comply with GPL-3.0.
 
 ## Disclaimer
@@ -70,5 +69,5 @@ It is not affiliated with, endorsed by or supported by Roblox Corporation.
 </p>
 
 <p align="center">
-  Developed by ZeyroVex.
+  Developed by <strong>ZeyroVex</strong>.
 </p>
